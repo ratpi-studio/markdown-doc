@@ -1,0 +1,87 @@
+{
+  "name": "markdown-docs-generator",
+  "version": "1.0.0",
+  "description": "A modern, beautiful documentation generator that converts markdown files into interactive HTML documentation sites",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mdocs": "dist/cli.js",
+    "markdown-docs": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && vite build --mode production",
+    "build:cli": "tsc --project tsconfig.cli.json",
+    "dev": "vite",
+    "preview": "vite preview",
+    "prepublishOnly": "npm run build && npm run build:cli",
+    "test": "vitest",
+    "lint": "eslint .",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "documentation",
+    "markdown",
+    "generator",
+    "static-site",
+    "docs",
+    "technical-documentation",
+    "html-generator",
+    "markdown-to-html"
+  ],
+  "license": "MIT",
+  "files": [
+    "dist",
+    "templates",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "chokidar": "^3.5.3",
+    "clsx": "^2.0.0",
+    "commander": "^11.1.0",
+    "express": "^4.18.2",
+    "framer-motion": "^10.16.16",
+    "fs-extra": "^11.2.0",
+    "fuse.js": "^7.0.0",
+    "glob": "^10.3.10",
+    "gray-matter": "^4.0.3",
+    "highlight.js": "^11.9.0",
+    "inquirer": "^9.2.12",
+    "lucide-react": "^0.522.0",
+    "markdown-it": "^13.0.2",
+    "markdown-it-anchor": "^8.6.7",
+    "markdown-it-table-of-contents": "^0.6.0",
+    "open": "^9.1.0",
+    "ora": "^7.0.1",
+    "prismjs": "^1.29.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^9.0.1",
+    "rehype-highlight": "^7.0.0",
+    "rehype-raw": "^7.0.0",
+    "remark-gfm": "^4.0.0",
+    "tailwind-merge": "^2.2.0",
+    "yaml": "^2.3.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.7",
+    "@types/markdown-it": "^13.0.7",
+    "@types/node": "^20.11.5",
+    "@types/prismjs": "^1.26.3",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.16",
+    "eslint": "^9.9.1",
+    "tailwindcss": "^3.4.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.4.2",
+    "vitest": "^1.2.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
